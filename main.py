@@ -22,6 +22,7 @@ def main() -> None:
     if len(data) > 1048576:
         raise SystemExit("entry.png exceeds the 1 MiB gate limit")
     (out_dir / "entry.png").write_bytes(data)
+    print(f"wrote {out_dir / 'entry.png'} ({len(data)} bytes)")
 
 
 if __name__ == "__main__":
